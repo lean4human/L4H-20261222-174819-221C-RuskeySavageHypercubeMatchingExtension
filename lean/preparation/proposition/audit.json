@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "In dimension two the unique undirected Hamiltonian cycle is the square itself. Its edge set contains every matching of the square.",
+      "clause": "cube",
+      "conclusion": "The chosen closed walk is one Hamiltonian cycle of the original cube and its edge set contains all the matching edges.",
+      "definitions": "Vertices are binary functions of length given by the dimension. Edges join two vertices precisely when the Hamming distance is one; the symmetric graph constructor adds no extra edges.",
+      "dependencies": "The statement uses the Mathlib graph-from-relation constructor, Hamming distance, graph matching predicate and Hamiltonian-cycle API.",
+      "hypotheses": "Only dimension at least two and the matching predicate are imposed. No assumption of perfectness, extendability, or a bound on the used directions is introduced.",
+      "nonvacuity": "Dimension two has seven matchings, including the empty matching and two perfect matchings. All have the square as a valid containing cycle.",
+      "quantifiers": "The quantifier ranges over each admissible dimension and each cube matching, with a cycle witness allowed to depend on the matching.",
+      "scope_and_credit": "The fixed Garden node credits Frank Ruskey and Carla D. Savage. The target is the general matching question, with Fink credited separately for the perfect case.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive claim starts with a square. Dimension one has just two vertices and one edge, so the usual Hamiltonian cycle convention excludes it.",
+      "clause": "dimension",
+      "conclusion": "The chosen closed walk is one Hamiltonian cycle of the original cube and its edge set contains all the matching edges.",
+      "definitions": "The binary cube, matching subgraph, Hamiltonian-cycle predicate and undirected edge inclusion are all explicit in the supplied Lean declarations.",
+      "dependencies": "The statement uses the Mathlib graph-from-relation constructor, Hamming distance, graph matching predicate and Hamiltonian-cycle API.",
+      "hypotheses": "Only dimension at least two and the matching predicate are imposed. No assumption of perfectness, extendability, or a bound on the used directions is introduced.",
+      "nonvacuity": "Dimension two has seven matchings, including the empty matching and two perfect matchings. All have the square as a valid containing cycle.",
+      "quantifiers": "The quantifier ranges over each admissible dimension and each cube matching, with a cycle witness allowed to depend on the matching.",
+      "scope_and_credit": "The fixed Garden node credits Frank Ruskey and Carla D. Savage. The target is the general matching question, with Fink credited separately for the perfect case.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In dimension two the unique undirected Hamiltonian cycle is the square itself. Its edge set contains every matching of the square.",
+      "clause": "matching",
+      "conclusion": "The chosen closed walk is one Hamiltonian cycle of the original cube and its edge set contains all the matching edges.",
+      "definitions": "The binary cube, matching subgraph, Hamiltonian-cycle predicate and undirected edge inclusion are all explicit in the supplied Lean declarations.",
+      "dependencies": "The statement uses the Mathlib graph-from-relation constructor, Hamming distance, graph matching predicate and Hamiltonian-cycle API.",
+      "hypotheses": "The quantifier ranges over arbitrary matching subgraphs, including the empty matching; the graph-library predicate requires disjoint edges and does not require saturation.",
+      "nonvacuity": "Dimension two has seven matchings, including the empty matching and two perfect matchings. All have the square as a valid containing cycle.",
+      "quantifiers": "The quantifier ranges over each admissible dimension and each cube matching, with a cycle witness allowed to depend on the matching.",
+      "scope_and_credit": "The fixed Garden node credits Frank Ruskey and Carla D. Savage. The target is the general matching question, with Fink credited separately for the perfect case.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In dimension two the unique undirected Hamiltonian cycle is the square itself. Its edge set contains every matching of the square.",
+      "clause": "cycle",
+      "conclusion": "A closed walk is required to satisfy the Hamiltonian-cycle predicate, which simultaneously imposes the simple cycle and full vertex coverage.",
+      "definitions": "The binary cube, matching subgraph, Hamiltonian-cycle predicate and undirected edge inclusion are all explicit in the supplied Lean declarations.",
+      "dependencies": "The statement uses the Mathlib graph-from-relation constructor, Hamming distance, graph matching predicate and Hamiltonian-cycle API.",
+      "hypotheses": "Only dimension at least two and the matching predicate are imposed. No assumption of perfectness, extendability, or a bound on the used directions is introduced.",
+      "nonvacuity": "Dimension two has seven matchings, including the empty matching and two perfect matchings. All have the square as a valid containing cycle.",
+      "quantifiers": "The quantifier ranges over each admissible dimension and each cube matching, with a cycle witness allowed to depend on the matching.",
+      "scope_and_credit": "The fixed Garden node credits Frank Ruskey and Carla D. Savage. The target is the general matching question, with Fink credited separately for the perfect case.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In dimension two the unique undirected Hamiltonian cycle is the square itself. Its edge set contains every matching of the square.",
+      "clause": "extension",
+      "conclusion": "Inclusion of edge sets requires every prescribed edge to occur in the same Hamiltonian cycle. Traversal in either direction represents the same undirected edge.",
+      "definitions": "The binary cube, matching subgraph, Hamiltonian-cycle predicate and undirected edge inclusion are all explicit in the supplied Lean declarations.",
+      "dependencies": "The statement uses the Mathlib graph-from-relation constructor, Hamming distance, graph matching predicate and Hamiltonian-cycle API.",
+      "hypotheses": "Only dimension at least two and the matching predicate are imposed. No assumption of perfectness, extendability, or a bound on the used directions is introduced.",
+      "nonvacuity": "Dimension two has seven matchings, including the empty matching and two perfect matchings. All have the square as a valid containing cycle.",
+      "quantifiers": "The quantifier ranges over each admissible dimension and each cube matching, with a cycle witness allowed to depend on the matching.",
+      "scope_and_credit": "The fixed Garden node credits Frank Ruskey and Carla D. Savage. The target is the general matching question, with Fink credited separately for the perfect case.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5347cf00bf8b9867bf27849a46aa9bb0d714c662c98b139859ce987f4f0708db",
+  "repository": "lean4human/L4H-20261222-174819-221C-RuskeySavageHypercubeMatchingExtension",
+  "reviewer_operation": "site-review-6WmYlaulY8fMcW3qpVqBtHq4qJ5uvcIu5I8tm8UNY1A",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen page asks for one Hamiltonian cycle of the cube containing every edge of any specified matching. The audit covers the dimension convention, adjacency, matching predicate, cycle witness and edge inclusion, and checks them against the exact elaborated source and target pair.",
+  "source_digest": "75651f633c3448333775023ab419f944b1169c074a64d8854bce87e06faaf40b",
+  "target_id": "proposition"
+}

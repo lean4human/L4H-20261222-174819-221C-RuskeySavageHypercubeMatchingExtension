@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-174819-221C-RuskeySavageHypercubeMatchingExtension",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "82a999a6a852630817481fca3d417703f606b6d493a75c86bde398a76996faa4",
+      "source": {
+        "revision": "682ea14d0c51fd06ff4df6d5ca602e7ebb1689d9",
+        "path": "README.md",
+        "sha256": "75651f633c3448333775023ab419f944b1169c074a64d8854bce87e06faaf40b",
+        "authors": [
+          "Frank Ruskey",
+          "Carla D. Savage"
+        ],
+        "locator": "Open Problem Garden 600, Question",
+        "prior_credit": "The Garden credits Frank Ruskey and Carla D. Savage. Jirka posted the question. Jiří Fink also records a question from Riste Škrekovski in private communication. The dimension convention follows Fink and Mütze. The binary cube encoding follows @LAPRAI. The case split by @mht77 and the proof by @deepqntm cover matchings contained in perfect matchings."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $d\\ge 2$, does every matching of the hypercube $Q_d$ lie in a Hamiltonian cycle of $Q_d$?",
+          "title": "The Ruskey–Savage hypercube matching question",
+          "value": "A matching may have no extension to a perfect matching. The question asks whether one spanning cycle can still contain it."
+        },
+        "zh": {
+          "statement": "对每个整数 $d\\ge 2$，超立方体 $Q_d$ 中的每个匹配是否都包含在 $Q_d$ 的某个哈密顿圈中？",
+          "title": "Ruskey 和 Savage 的超立方体匹配扩充问题",
+          "value": "有些匹配无法扩成完美匹配。这个问题追问，即使如此，能否找到包含它的一个生成圈。"
+        }
+      }
+    }
+  }
 }
